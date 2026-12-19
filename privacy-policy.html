@@ -1,101 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — FacePop</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; color: #202124; }
-  h1 { font-size: 1.9em; margin-bottom: 4px; }
-  h2 { font-size: 1.25em; margin-top: 2em; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; }
-  .updated { color: #5f6368; font-size: 0.92em; margin-top: 0; }
-  ul { padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  strong { color: #000; }
-  .callout { background: #f8f9fa; border-left: 4px solid #1a73e8; padding: 12px 16px; margin: 16px 0; border-radius: 0 4px 4px 0; }
-</style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — FacePop</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 32px 20px;
+        line-height: 1.65;
+        color: #202124;
+      }
+      h1 {
+        font-size: 1.9em;
+        margin-bottom: 4px;
+      }
+      h2 {
+        font-size: 1.25em;
+        margin-top: 2em;
+        border-bottom: 1px solid #e0e0e0;
+        padding-bottom: 6px;
+      }
+      .updated {
+        color: #5f6368;
+        font-size: 0.92em;
+        margin-top: 0;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      strong {
+        color: #000;
+      }
+      .callout {
+        background: #f8f9fa;
+        border-left: 4px solid #1a73e8;
+        padding: 12px 16px;
+        margin: 16px 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .footer {
+        margin-top: 40px;
+        padding-top: 16px;
+        border-top: 1px solid #e0e0e0;
+        font-size: 0.92em;
+        color: #5f6368;
+      }
+      .footer a {
+        color: #1a73e8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy</h1>
+    <p class="updated">FacePop — Last updated: December 2026</p>
 
-<h1>Privacy Policy</h1>
-<p class="updated">FacePop — Last updated: December 2026</p>
+    <div class="callout">
+      <strong>Summary:</strong> This extension processes video and related page
+      data <strong>locally in your browser</strong>. It does not send your data
+      to any extension-operated server, does not sell your data, and does not
+      use your data for advertising. Images extracted by the optional
+      remote-face feature are held <strong>in session only</strong> and are not
+      saved or retained outside the current extension session.
+    </div>
 
-<div class="callout">
-<strong>Summary:</strong> This extension processes video and related page data <strong>locally in your browser</strong>. It does not send your data to any extension-operated server, does not sell your data, and does not use your data for advertising. Images extracted by the optional remote-face feature are held <strong>in session only</strong> and are not saved or retained outside the current extension session.
-</div>
+    <h2>1. Data this extension collects and processes</h2>
+    <p>
+      When you enable the extension and grant consent, it reads and processes
+      the following data locally:
+    </p>
+    <ul>
+      <li>
+        <strong>Camera and video frames</strong> — video streams from your
+        camera and from video elements on the page where a website requests
+        camera access, solely to render your selected overlays, watermark, and
+        other chosen effects into the output stream.
+      </li>
+      <li>
+        <strong>Page and video metadata</strong> — information needed to place
+        overlays correctly (for example video element position and size, and
+        page context).
+      </li>
+      <li>
+        <strong>Optional face-related data</strong> — if you enable face
+        tracking: face box position, facial landmarks, head-tilt angle, and
+        confidence values; if you enable lighting match: lighting statistics of
+        the video.
+      </li>
+      <li>
+        <strong>Optional remote-participant data</strong> — if you use the
+        remote-face feature: the extension scans video elements on the page, may
+        read participant labels/identifiers present in the page markup (for
+        example <code>aria-label</code>, <code>data-user-id</code>, or
+        <code>data-participant-id</code> attributes) to list candidates, and on
+        your action extracts a cropped image of a selected participant's face
+        for use as an overlay source.
+      </li>
+      <li>
+        <strong>User-provided images</strong> — a custom overlay image you
+        upload yourself.
+      </li>
+      <li>
+        <strong>Saved settings</strong> — your consent choice, overlay
+        configuration (position, size, opacity, face-tracking, watermark,
+        lighting, background-removal settings), and any custom image you
+        uploaded, stored locally as described below.
+      </li>
+    </ul>
 
-<h2>1. Data this extension collects and processes</h2>
-<p>When you enable the extension and grant consent, it reads and processes the following data locally:</p>
-<ul>
-  <li><strong>Camera and video frames</strong> — video streams from your camera and from video elements on the page where a website requests camera access, solely to render your selected overlays, watermark, and other chosen effects into the output stream.</li>
-  <li><strong>Page and video metadata</strong> — information needed to place overlays correctly (for example video element position and size, and page context).</li>
-  <li><strong>Optional face-related data</strong> — if you enable face tracking: face box position, facial landmarks, head-tilt angle, and confidence values; if you enable lighting match: lighting statistics of the video.</li>
-  <li><strong>Optional remote-participant data</strong> — if you use the remote-face feature: the extension scans video elements on the page, may read participant labels/identifiers present in the page markup (for example <code>aria-label</code>, <code>data-user-id</code>, or <code>data-participant-id</code> attributes) to list candidates, and on your action extracts a cropped image of a selected participant's face for use as an overlay source.</li>
-  <li><strong>User-provided images</strong> — a custom overlay image you upload yourself.</li>
-  <li><strong>Saved settings</strong> — your consent choice, overlay configuration (position, size, opacity, face-tracking, watermark, lighting, background-removal settings), and any custom image you uploaded, stored locally as described below.</li>
-</ul>
+    <h2>2. How data is used</h2>
+    <p>
+      All processing described above happens
+      <strong>inside your browser, on your device</strong>. The extension uses
+      this data only to:
+    </p>
+    <ul>
+      <li>
+        render your chosen overlays, watermark, face box, and effects into the
+        video output requested by the website you are using;
+      </li>
+      <li>
+        provide the optional features you explicitly enable (face tracking,
+        lighting match, background removal, remote-face extraction);
+      </li>
+      <li>remember your settings between sessions.</li>
+    </ul>
+    <p>
+      The extension does <strong>not</strong> use your data for advertising,
+      profiling, analytics, or any purpose other than the single purpose stated
+      in its Chrome Web Store listing.
+    </p>
 
-<h2>2. How data is used</h2>
-<p>All processing described above happens <strong>inside your browser, on your device</strong>. The extension uses this data only to:</p>
-<ul>
-  <li>render your chosen overlays, watermark, face box, and effects into the video output requested by the website you are using;</li>
-  <li>provide the optional features you explicitly enable (face tracking, lighting match, background removal, remote-face extraction);</li>
-  <li>remember your settings between sessions.</li>
-</ul>
-<p>The extension does <strong>not</strong> use your data for advertising, profiling, analytics, or any purpose other than the single purpose stated in its Chrome Web Store listing.</p>
+    <h2>3. What the extension does NOT do</h2>
+    <ul>
+      <li>
+        It does <strong>not</strong> transmit camera/video data, page data, face
+        data, or extracted images to any server operated by the extension
+        developer.
+      </li>
+      <li>
+        It does <strong>not</strong> sell, rent, or share your data with third
+        parties for advertising or any unrelated purpose.
+      </li>
+      <li>
+        It does <strong>not</strong> load remote code; all scripts, WebAssembly,
+        and models are bundled inside the extension package.
+      </li>
+      <li>
+        It does <strong>not</strong> read your browsing history, cookies,
+        credentials, location, or financial/health data.
+      </li>
+    </ul>
+    <p>
+      <strong>Chrome Web Store Limited Use compliance:</strong> The use of user
+      data by this extension adheres to the Chrome Web Store User Data Policy,
+      including the Limited Use requirements. User data is used only to provide
+      or improve the extension's single purpose as described above; it is
+      <strong>not</strong> sold or transferred to third parties outside the
+      approved use cases; it is <strong>not</strong> used or transferred for
+      purposes unrelated to the extension's single purpose; and it is
+      <strong>not</strong> used or transferred to determine creditworthiness or
+      for lending purposes.
+    </p>
 
-<h2>3. What the extension does NOT do</h2>
-<ul>
-  <li>It does <strong>not</strong> transmit camera/video data, page data, face data, or extracted images to any server operated by the extension developer.</li>
-  <li>It does <strong>not</strong> sell, rent, or share your data with third parties for advertising or any unrelated purpose.</li>
-  <li>It does <strong>not</strong> load remote code; all scripts, WebAssembly, and models are bundled inside the extension package.</li>
-  <li>It does <strong>not</strong> read your browsing history, cookies, credentials, location, or financial/health data.</li>
-</ul>
-<p><strong>Chrome Web Store Limited Use compliance:</strong> The use of user data by this extension adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. User data is used only to provide or improve the extension's single purpose as described above; it is <strong>not</strong> sold or transferred to third parties outside the approved use cases; it is <strong>not</strong> used or transferred for purposes unrelated to the extension's single purpose; and it is <strong>not</strong> used or transferred to determine creditworthiness or for lending purposes.</p>
+    <h2>4. Processed output and the requesting website</h2>
+    <p>
+      The processed video output containing your overlays, watermark, or other
+      effects is
+      <strong>returned to the website that requested camera access</strong>.
+      From that point onward, what the website (and any meeting service or
+      participants) does with the output — including displaying, transmitting,
+      or recording it — is controlled by that website, not by this extension.
+      The extension has no control over and receives no copy of what the website
+      does with the output.
+    </p>
 
-<h2>4. Processed output and the requesting website</h2>
-<p>The processed video output containing your overlays, watermark, or other effects is <strong>returned to the website that requested camera access</strong>. From that point onward, what the website (and any meeting service or participants) does with the output — including displaying, transmitting, or recording it — is controlled by that website, not by this extension. The extension has no control over and receives no copy of what the website does with the output.</p>
+    <h2>5. Remote-face images: session-only</h2>
+    <p>
+      A face-crop image extracted by the remote-face feature is held
+      <strong>only in memory for the current extension session</strong>. It is:
+    </p>
+    <ul>
+      <li>
+        not written to <code>chrome.storage</code>, not written to disk, and not
+        uploaded anywhere by the extension;
+      </li>
+      <li>
+        cleared when you change or clear the selection, withdraw consent, or the
+        session/page ends.
+      </li>
+    </ul>
+    <p>
+      As with all processed output (section 4), an extracted image may appear in
+      output shared by the requesting website; the extension itself does not
+      share it.
+    </p>
+    <p class="note">
+      <em
+        >Note: a custom overlay image that you upload yourself is a separate
+        feature and is stored locally as described in section 6.</em
+      >
+    </p>
 
-<h2>5. Remote-face images: session-only</h2>
-<p>A face-crop image extracted by the remote-face feature is held <strong>only in memory for the current extension session</strong>. It is:</p>
-<ul>
-  <li>not written to <code>chrome.storage</code>, not written to disk, and not uploaded anywhere by the extension;</li>
-  <li>cleared when you change or clear the selection, withdraw consent, or the session/page ends.</li>
-</ul>
-<p>As with all processed output (section 4), an extracted image may appear in output shared by the requesting website; the extension itself does not share it.</p>
-<p class="note"><em>Note: a custom overlay image that you upload yourself is a separate feature and is stored locally as described in section 6.</em></p>
+    <h2>6. Local storage and retention</h2>
+    <p>
+      The following are stored in your browser's local extension storage
+      (<code>chrome.storage.local</code>):
+    </p>
+    <ul>
+      <li>your consent choice and extension settings;</li>
+      <li>your uploaded custom overlay image (only if you upload one).</li>
+    </ul>
+    <p>
+      This data stays on your device until you change it or uninstall the
+      extension. No data from this list is sent off your device by the
+      extension.
+    </p>
+    <p>
+      <strong>To delete everything:</strong> clear the custom image from the
+      popup (Use default), withdraw consent, or uninstall the extension —
+      uninstalling removes all extension storage.
+    </p>
 
-<h2>6. Local storage and retention</h2>
-<p>The following are stored in your browser's local extension storage (<code>chrome.storage.local</code>):</p>
-<ul>
-  <li>your consent choice and extension settings;</li>
-  <li>your uploaded custom overlay image (only if you upload one).</li>
-</ul>
-<p>This data stays on your device until you change it or uninstall the extension. No data from this list is sent off your device by the extension.</p>
-<p><strong>To delete everything:</strong> clear the custom image from the popup (Use default), withdraw consent, or uninstall the extension — uninstalling removes all extension storage.</p>
+    <h2>7. Data recipients</h2>
+    <p>Your data is disclosed only to:</p>
+    <ul>
+      <li>
+        the <strong>website/meeting you are using</strong> — via the processed
+        output described in section 4;
+      </li>
+      <li>
+        <strong>no one else</strong> — the extension developer receives none of
+        this data.
+      </li>
+    </ul>
 
-<h2>7. Data recipients</h2>
-<p>Your data is disclosed only to:</p>
-<ul>
-  <li>the <strong>website/meeting you are using</strong> — via the processed output described in section 4;</li>
-  <li><strong>no one else</strong> — the extension developer receives none of this data.</li>
-</ul>
+    <h2>8. Security</h2>
+    <p>
+      All processing is local to your browser. The extension makes no network
+      requests containing camera, video, face, page, or settings data. Data at
+      rest exists only in your browser's extension storage on your device.
+    </p>
 
-<h2>8. Security</h2>
-<p>All processing is local to your browser. The extension makes no network requests containing camera, video, face, page, or settings data. Data at rest exists only in your browser's extension storage on your device.</p>
+    <h2>9. Your choices and rights</h2>
+    <ul>
+      <li>
+        <strong>Consent:</strong> processing begins only after you explicitly
+        accept the disclosure in the extension popup. You can withdraw consent
+        at any time via the checkbox; this stops processing and clears the
+        session remote-face selection.
+      </li>
+      <li>
+        <strong>Feature controls:</strong> each optional feature (face tracking,
+        lighting match, background removal, remote-face) can be turned off
+        independently.
+      </li>
+      <li>
+        <strong>Deletion:</strong> remove your custom image from the popup, or
+        uninstall the extension to delete all stored data.
+      </li>
+    </ul>
 
-<h2>9. Your choices and rights</h2>
-<ul>
-  <li><strong>Consent:</strong> processing begins only after you explicitly accept the disclosure in the extension popup. You can withdraw consent at any time via the checkbox; this stops processing and clears the session remote-face selection.</li>
-  <li><strong>Feature controls:</strong> each optional feature (face tracking, lighting match, background removal, remote-face) can be turned off independently.</li>
-  <li><strong>Deletion:</strong> remove your custom image from the popup, or uninstall the extension to delete all stored data.</li>
-</ul>
+    <h2>10. Changes to this policy</h2>
+    <p>
+      If this policy changes materially, the updated version will be published
+      at this same URL and the extension's Chrome Web Store listing will be
+      updated accordingly.
+    </p>
 
-<h2>10. Changes to this policy</h2>
-<p>If this policy changes materially, the updated version will be published at this same URL and the extension's Chrome Web Store listing will be updated accordingly.</p>
+    <h2>11. Permissions this extension requests</h2>
+    <ul>
+      <li>
+        <strong>storage</strong> — to save your consent choice, settings, and
+        any uploaded overlay image locally in your browser.
+      </li>
+      <li>
+        <strong>scripting + activeTab</strong> — temporary access to the tab
+        you are viewing, only while the popup is open, for the optional
+        remote-face fallback messaging path. The extension requests
+        <strong>no broad host permission</strong> for this.
+      </li>
+      <li>
+        <strong>Content scripts on the sites you visit</strong> — installed
+        automatically at page load so the camera hook is in place
+        <em>before</em> the site starts your camera. This is the access
+        referenced by the browser's "read and change your data on websites"
+        install warning; it is used solely to render your chosen effects into
+        the video stream, exactly as described above — never to collect or
+        transmit anything.
+      </li>
+    </ul>
 
-<h2>11. Contact</h2>
-<p>For privacy questions or requests, contact the developer using the contact email listed on the extension's Chrome Web Store listing page.</p>
+    <h2>12. Contact</h2>
+    <p>
+      For privacy questions or requests, visit the
+      <a href="support.html">Support &amp; FAQ</a> page, or contact the
+      developer using the contact email listed on the extension's Chrome Web
+      Store listing page.
+    </p>
 
-</body>
+    <div class="footer">
+      FacePop · <a href="index.html">Home</a> ·
+      <a href="support.html">Support &amp; FAQ</a> ·
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </body>
 </html>
