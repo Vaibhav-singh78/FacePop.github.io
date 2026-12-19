@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support &amp; FAQ — FacePop</title>
+<meta name="description" content="FacePop help, frequently asked questions, bug reporting, and contact information.">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; color: #202124; }
+  h1 { font-size: 1.9em; margin-bottom: 4px; }
+  h2 { font-size: 1.25em; margin-top: 2em; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; }
+  .updated { color: #5f6368; font-size: 0.92em; margin-top: 0; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  strong { color: #000; }
+  .callout { background: #f8f9fa; border-left: 4px solid #1a73e8; padding: 12px 16px; margin: 16px 0; border-radius: 0 4px 4px 0; }
+  .cta { display: inline-block; background: #1a73e8; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; margin: 8px 8px 8px 0; }
+  .cta.secondary { background: #fff; color: #1a73e8; border: 1px solid #1a73e8; }
+  .faq q { font-weight: 600; }
+  .footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e0e0e0; font-size: 0.92em; color: #5f6368; }
+  .footer a { color: #1a73e8; }
+</style>
+</head>
+<body>
+
+<h1>FacePop — Support &amp; FAQ</h1>
+<p class="updated">Help with the FacePop Chrome extension</p>
+
+<div class="callout">
+<strong>Quick help:</strong> most issues are fixed by three steps — (1) accept the privacy disclosure in the popup, (2) make sure the overlay/background-removal toggles you want are switched on, (3) reload the page so the extension can hook the camera before the site starts it.
+</div>
+
+<p>
+  <a class="cta" href="https://github.com/vaibhav-singh78/FacePop.github.io/issues">Report a bug on GitHub</a>
+  <a class="cta secondary" href="https://chromewebstore.google.com/search/FacePop">Chrome Web Store listing</a>
+</p>
+
+<h2>How to get help</h2>
+<ul>
+  <li><strong>Bug reports &amp; feature requests:</strong> open an issue on <a href="https://github.com/vaibhav-singh78/FacePop.github.io/issues">GitHub Issues</a>. Include the steps to reproduce, the website where it happened, your browser version, and the FacePop version (shown in the popup or on the store listing).</li>
+  <li><strong>Privacy questions:</strong> see the <a href="privacy-policy.html">Privacy Policy</a>, or use the contact email listed on the extension's Chrome Web Store listing page.</li>
+  <li><strong>Before reporting:</strong> check the FAQ below — the most common problems are already covered.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<div class="faq">
+<p><q>The overlay doesn't appear on the video.</q><br>
+Accept the disclosure checkbox in the popup first — all controls stay locked until you do. Then enable <strong>Overlay</strong>, pick or upload an image, and reload the site page. Some sites start the camera before the extension can hook it; a reload fixes that.</p>
+
+<p><q>Background removal isn't removing anything.</q><br>
+Toggle <strong>Background removal</strong> off and on after the image is loaded — it runs once per image, not on every frame, so it needs a toggle or a new image to run. Processing is local AI segmentation and takes a moment on large images. If it fails, the extension falls back to your original image rather than showing a broken result.</p>
+
+<p><q>Does background removal keep my hat / hair / glasses?</q><br>
+Yes — it segments the whole person, not just the face, so headwear and accessories are kept whenever they are visible in the frame. For the remote-face feature, the crop comes from the detected face area, so very large hats may be cut at the edges.</p>
+
+<p><q>Remote face doesn't list any participants.</q><br>
+The feature scans video elements currently present on the page. The participant must be visible in a video element, and candidate labels come from the page's markup. Not every site exposes this — if the list is empty, the site doesn't provide usable candidates.</p>
+
+<p><q>Is my camera video uploaded anywhere?</q><br>
+No. All processing happens locally in your browser. Nothing — camera, video, faces, or page data — is sent to any server operated by the developer. See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+<p><q>Where are my settings and uploaded image stored?</q><br>
+Locally, in your browser's extension storage (<code>chrome.storage</code>). They never leave your device. Uninstalling the extension removes all of it.</p>
+
+<p><q>My video looks mirrored on my screen.</q><br>
+That's your own preview — other participants see you normally, and the watermark reads correctly to them.</p>
+
+<p><q>How do I turn everything off / uninstall?</q><br>
+Withdraw the consent checkbox in the popup to stop all processing immediately, or remove the extension from Chrome's extension page to uninstall it completely.</p>
+</div>
+
+<h2>Tips for best results</h2>
+<ul>
+  <li>Use well-lit, clearly contrasting overlay images (transparent PNGs work best).</li>
+  <li>Grant camera permission when the site asks; the extension works within the site's own camera stream.</li>
+  <li>Pin the FacePop icon to the toolbar so its toggles are one click away during a call.</li>
+</ul>
+
+<div class="footer">
+  FacePop · <a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="support.html">Support &amp; FAQ</a>
+</div>
+
+</body>
+</html>
