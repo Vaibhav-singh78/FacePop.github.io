@@ -60,6 +60,9 @@ The feature scans video elements currently present on the page. The participant 
 <p><q>Is my camera video uploaded anywhere?</q><br>
 No. All processing happens locally in your browser. Nothing — camera, video, faces, or page data — is sent to any server operated by the developer. See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
+<p><q>Chrome warns that FacePop can "read and change your data on all websites" — is that safe?</q><br>
+That warning comes from the on-page camera hook: it must be installed when a page loads, <em>before</em> the site starts your camera, and the extension can't know in advance which site will ask for the camera. It uses that access only to render your chosen effects into the video stream — never to collect, track, or send anything. The extension requests no broad host permission for its own actions; extra actions from the popup use temporary access to the tab you're viewing only. Full details in the <a href="privacy-policy.html">Privacy Policy</a> (section 11).</p>
+
 <p><q>Where are my settings and uploaded image stored?</q><br>
 Locally, in your browser's extension storage (<code>chrome.storage</code>). They never leave your device. Uninstalling the extension removes all of it.</p>
 
